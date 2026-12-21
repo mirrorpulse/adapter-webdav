@@ -1,0 +1,13 @@
+{
+  "adapter.title": "WebDAV",
+  "adapter.description": "Синхронизируйте файлы с сервера WebDAV.",
+  "adapter.setup": "Подключение WebDAV",
+  "adapter.instructions": "Введите URL папки WebDAV и выберите способ аутентификации сервера.",
+  "field.endpoint": "URL папки WebDAV",
+  "field.authentication": "Аутентификация",
+  "auth.none": "Анонимный доступ",
+  "auth.basic": "Имя пользователя и пароль",
+  "auth.bearer": "Токен Bearer",
+  "field.username": "Имя пользователя",
+  "field.passwordOrToken": "Пароль или токен"
+}

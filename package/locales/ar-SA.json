@@ -1,0 +1,13 @@
+{
+  "adapter.title": "WebDAV",
+  "adapter.description": "زامن الملفات من خادم WebDAV.",
+  "adapter.setup": "اتصال WebDAV",
+  "adapter.instructions": "أدخل عنوان مجلد WebDAV واختر طريقة المصادقة التي يستخدمها الخادم.",
+  "field.endpoint": "عنوان مجلد WebDAV",
+  "field.authentication": "المصادقة",
+  "auth.none": "وصول مجهول",
+  "auth.basic": "اسم المستخدم وكلمة المرور",
+  "auth.bearer": "رمز وصول من نوع Bearer",
+  "field.username": "اسم المستخدم",
+  "field.passwordOrToken": "كلمة المرور أو الرمز المميز"
+}
