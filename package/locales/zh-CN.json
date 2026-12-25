@@ -1,0 +1,13 @@
+{
+  "adapter.title": "WebDAV",
+  "adapter.description": "同步 WebDAV 服务器中的文件。",
+  "adapter.setup": "WebDAV 连接",
+  "adapter.instructions": "请输入 WebDAV 文件夹网址，并选择服务器使用的认证方式。",
+  "field.endpoint": "WebDAV 文件夹网址",
+  "field.authentication": "认证方式",
+  "auth.none": "匿名访问",
+  "auth.basic": "用户名和密码",
+  "auth.bearer": "Bearer 令牌",
+  "field.username": "用户名",
+  "field.passwordOrToken": "密码或令牌"
+}
