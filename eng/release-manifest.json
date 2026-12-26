@@ -33,12 +33,37 @@
     "rangeRead": true
   },
   "locales": [
-    "en-US"
+    "en-US",
+    "zh-CN",
+    "ar-SA",
+    "fr-FR",
+    "ru-RU",
+    "es-ES"
   ],
   "localeMetadata": {
     "en-US": {
       "displayName": "WebDAV",
       "resourcePath": "locales/en-US.json"
+    },
+    "zh-CN": {
+      "displayName": "WebDAV",
+      "resourcePath": "locales/zh-CN.json"
+    },
+    "ar-SA": {
+      "displayName": "WebDAV",
+      "resourcePath": "locales/ar-SA.json"
+    },
+    "fr-FR": {
+      "displayName": "WebDAV",
+      "resourcePath": "locales/fr-FR.json"
+    },
+    "ru-RU": {
+      "displayName": "WebDAV",
+      "resourcePath": "locales/ru-RU.json"
+    },
+    "es-ES": {
+      "displayName": "WebDAV",
+      "resourcePath": "locales/es-ES.json"
     }
   },
   "minimumMirrorPulseVersion": "1.0.0",
