@@ -1,11 +1,27 @@
 # MirrorPulse WebDAV Adapter
 
+Included with MirrorPulse. Supports [MirrorPulse](https://github.com/mirrorpulse/MirrorPulse/blob/develop/README.md) on supported Windows 11 releases from 24H2, x64 and ARM64. Use HTTPS. Verify the server certificate before supplying credentials.
+
+## Contribute a change
+
+Use PowerShell 7, Git and the exact .NET SDK in `global.json`. Allow network access for the pinned SDK and dependencies. Open pull requests against `develop` with test results and synthetic reproduction steps.
+
+```powershell
+git clone -b develop https://github.com/mirrorpulse/adapter-webdav.git C:\webdav
+Set-Location C:\webdav
+pwsh ./eng/verify.ps1
+```
+
+[Release policy](docs/repository-policy.md) · [Support](https://github.com/mirrorpulse/adapter-webdav/issues) · [Private reports](https://github.com/mirrorpulse/MirrorPulse/security/advisories/new) · [License](LICENSE)
+
+## Deployment
+
 Each deployment syncs one WebDAV folder. Enter its URL and choose anonymous access, a username and password, or a bearer token in the MirrorPulse setup form.
 
 This is the official repository for the MirrorPulse WebDAV Adapter.
 
 The Worker consumes the fixed, hash-verified published `MirrorPulse.Adapter.Sdk`
-1.0.0-preview.5 package and runs over the current-user Named Pipe v2 protocol. Each enabled
+1.0.0 package and runs over the current-user Named Pipe v2 protocol. Each enabled
 root has its own endpoint, HTTP client and Host credential reference. Basic and
 Bearer authentication stay scoped to that root; disabled roots do not parse their
 endpoint, request credentials or send HTTP requests.
@@ -98,7 +114,7 @@ The release workflow runs fourteen actual WebDAV HTTP/Worker cases on both nativ
 architectures and verifies production installation, Host-owned credentials,
 Named Pipe routing, CfSharp demand reads and conditional mutations using fixed
 MirrorPulse source `447e4b1cc981066f3c878287585cc3a38cac69cd`. It records both source
-commits, the exact published SDK 1.0.0-preview.5 source and the candidate package hash.
+commits, the exact published SDK 1.0.0 source and the candidate package hash.
 Official candidates must pass the product's fixed publisher trust; exported public
 keys authorize only disposable dry-run verification. Previously published v1
 assets remain available until a reviewed stable v2 release supersedes `latest`.
